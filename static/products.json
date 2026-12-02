@@ -1,0 +1,143 @@
+[
+  {
+    "slug": "pomeranian-ready-to-ship",
+    "name": "Needle Felted Pomeranian",
+    "badge": "Ready to ship",
+    "badge_gold": false,
+    "price": "$80.00 USD",
+    "old_price": null,
+    "images": [
+      "pom1.jpg",
+      "pom2.jpg",
+      "pom3.jpg",
+      "pom4.jpg"
+    ],
+    "specs": [
+      [
+        "Size",
+        "Approx. 3.5 inches (9 cm)"
+      ],
+      [
+        "Material",
+        "100% organic wool"
+      ],
+      [
+        "Ready to ship",
+        "1-2 business days"
+      ]
+    ],
+    "description": "This adorable 3.5-inch Pomeranian sculpture is handmade from 100% wool, capturing the soft texture and sweet expression of the breed.",
+    "paypal_id": "P2FGLP4694Q4A",
+    "sold": false,
+    "hidden": false
+  },
+  {
+    "slug": "pomeranian-sale",
+    "name": "Needle Felted Pomeranian",
+    "badge": "Sale",
+    "badge_gold": false,
+    "price": "$80.00 USD",
+    "old_price": "$100.00 USD",
+    "images": [
+      "poms1.jpeg",
+      "poms2.jpeg",
+      "poms3.jpeg",
+      "poms4.jpeg",
+      "poms5.jpeg",
+      "poms6.jpeg"
+    ],
+    "specs": [
+      [
+        "Size",
+        "Approx. 3.5 inches (9 cm)"
+      ],
+      [
+        "Material",
+        "100% organic wool"
+      ],
+      [
+        "Ready to ship",
+        "1-2 business days"
+      ]
+    ],
+    "description": "A fluffy, beautifully hand-crafted Pomeranian miniature sculpture looking for a loving home.",
+    "paypal_id": "PCX7X2BUL9T88",
+    "sold": false,
+    "hidden": false
+  },
+  {
+    "slug": "custom-dog-sculpture",
+    "name": "Custom Dog Sculpture",
+    "badge": "Commission",
+    "badge_gold": true,
+    "price": "$130.00 USD",
+    "old_price": null,
+    "images": [
+      "galerija1.jpeg",
+      "galerija2.jpeg",
+      "galerija3.jpeg",
+      "galerija4.jpeg"
+    ],
+    "specs": [
+      [
+        "Waiting time",
+        "6-8 weeks"
+      ],
+      [
+        "Size",
+        "3-4\" (perfect for display)"
+      ],
+      [
+        "Eyes",
+        "Round black glass"
+      ]
+    ],
+    "description": "Crafted directly from your personal photos with extreme care. Send photos to mywoolice@gmail.com.",
+    "paypal_id": "H24CVD3H5JH94",
+    "sold": false,
+    "hidden": false,
+    "anchor": "custom"
+  },
+  {
+    "slug": "gnome-ornament",
+    "name": "Needle Felted Gnome Ornament",
+    "badge": "Handmade",
+    "badge_gold": false,
+    "price": "$30.00 USD",
+    "old_price": null,
+    "images": [
+      "gnom1.jpeg",
+      "gnom2.jpeg",
+      "gnom3.jpeg",
+      "gnom4.jpeg",
+      "gnom5.jpeg"
+
+    ],
+    "specs": [
+      [
+        "Size",
+        "4.3\" x 4.3\" (11 x 11 cm)"
+      ]
+    ],
+    "description": "A cheerful little gnome with a red polka-dot hat, green scarf and fluffy white beard, sitting in a hand-wrapped wool hoop. Needle felted by hand, perfect as a Christmas ornament or a cozy gift.",
+    "paypal_id": "K53DT76TNKDJ8",
+    "sold": false,
+    "hidden": false
+  },
+  {
+    "slug": "planner",
+    "name": "Woolice Felts Planner 2026",
+    "badge": "Digital Download",
+    "badge_gold": false,
+    "price": "$14.99 USD",
+    "old_price": null,
+    "images": [
+      "planner.jpeg"
+    ],
+    "specs": [],
+    "description": "Bring warmth to your year with our 2026 planner. Features 12 unique photographs of my handmade sculptures.",
+    "paypal_id": "9QZ5CQ24DXXGC",
+    "sold": false,
+    "hidden": true
+  }
+]

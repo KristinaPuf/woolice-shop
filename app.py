@@ -3,7 +3,7 @@ import os
 
 import requests
 from dotenv import load_dotenv
-from flask import Flask, jsonify, request, send_from_directory
+from flask import Flask, abort, jsonify, render_template, request, send_from_directory
 from flask_cors import CORS
 
 load_dotenv()
@@ -13,6 +13,8 @@ app = Flask(__name__)
 # Dozvoljeni sajtovi koji smeju da šalju porudžbine (GitHub Pages + Render)
 CORS(app, origins=[
     "https://kristinapuf.github.io",
+    "https://woolice.art",
+    "https://www.woolice.art",
     os.getenv("RENDER_EXTERNAL_URL", ""),
 ])
 
@@ -25,6 +27,19 @@ CHAT_ID = os.getenv("CHAT_ID")
 @app.route("/")
 def index():
     return send_from_directory(".", "index.html")
+
+
+def load_products():
+    with open(os.path.join(app.static_folder, "products.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+@app.route("/p/<slug>")
+def product(slug):
+    for p in load_products():
+        if p["slug"] == slug and not p.get("hidden"):
+            return render_template("product.html", p=p)
+    abort(404)
 
 
 def send_telegram_message(message):

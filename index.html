@@ -31,98 +31,7 @@
   <!-- PayPal SDK -->
   <script src="https://www.paypal.com/sdk/js?client-id=BAAySwA2fitLTCPW8A3wKnCj06CGw2fAjcOK02IH-BNUjAyzoRZLDKgb-CpBVwVqHiXTY1SyFKMnsk1xts&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
 
-  <style>
-:root{--ink:#2b211c;--cocoa:#3d2b21;--cocoa-dark:#291c15;--oat:#f7f2eb;--paper:#fffdfa;--line:#e6d9cb;--muted:#6b605a;--sale:#b23a2e;--gold:#b98f66;--r:14px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Figtree',system-ui,sans-serif;background:var(--oat);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.15;letter-spacing:-.01em}
-h2{font-size:clamp(1.8rem,3.5vw,2.4rem);color:var(--cocoa)}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-:focus-visible{outline:2px solid var(--cocoa);outline-offset:3px}
-.container,.nav-wrapper{max-width:1120px;margin:0 auto;padding:0 20px}
-.announce{background:var(--cocoa);color:#f3e9de;text-align:center;font-size:.85rem;padding:8px 16px}
-.header{position:sticky;top:0;z-index:100;background:rgba(247,242,235,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-wrapper{display:flex;justify-content:space-between;align-items:center;height:68px}
-.brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces',serif;font-size:1.25rem;color:var(--cocoa)}
-.logo{height:42px;width:42px;border-radius:50%;object-fit:cover}
-.nav-links{display:flex;gap:28px;align-items:center;list-style:none}
-.nav-btn{font-size:.95rem;font-weight:500;color:var(--muted)}.nav-btn:hover{color:var(--cocoa)}
-.order-now-btn{background:var(--cocoa);color:#fff!important;padding:9px 20px;border-radius:999px}.order-now-btn:hover{background:var(--cocoa-dark)}
-.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:1.3rem;color:var(--cocoa);cursor:pointer}
-.hero{position:relative;overflow:hidden;background:var(--paper) url('static/images/vuna3.jpeg') center/cover}
-.hero::before{content:'';position:absolute;inset:0;background:rgba(255,253,250,.72)}
-.hero-container{position:relative;max-width:1120px;margin:0 auto;padding:72px 20px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--cocoa);margin-bottom:18px}
-.hero-description{color:var(--muted);font-size:1.1rem;max-width:34em;margin-bottom:28px}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--cocoa)}
-.btn-primary{background:var(--cocoa);color:#fff}.btn-primary:hover{background:var(--cocoa-dark)}
-.btn-ghost{background:var(--paper);color:var(--cocoa)}.btn-ghost:hover{background:var(--oat)}
-.hero-image img{margin:0 auto;max-height:420px;width:auto}
-.trust{background:var(--paper);border-bottom:1px solid var(--line)}
-.trust ul{max-width:1120px;margin:0 auto;padding:22px 20px;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;font-size:.92rem}
-.trust strong{display:block;color:var(--cocoa);font-weight:600}.trust span{color:var(--muted)}
-.order-section,.how-it-works-section,.gallery-section,.about-section,.faq-section,.contact-section{max-width:1120px;margin:0 auto;padding:76px 20px}
-.section-title-wrapper{margin-bottom:36px;max-width:40em}
-.section-title-wrapper p,.section-subtitle{color:var(--muted);margin-top:8px}
-.section-subtitle{margin-bottom:36px;max-width:40em}
-.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
-.product-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px}
-.card-main-image{aspect-ratio:1;overflow:hidden;border-radius:10px;background:var(--oat)}
-.card-main-image a,.card-main-image img{display:block;width:100%;height:100%;object-fit:cover}
-.card-badge{position:absolute;top:26px;left:26px;background:var(--paper);color:var(--cocoa);font-size:.78rem;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--line)}
-.card-badge.gold{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
-.product-card h3{font-size:1.2rem;margin:14px 2px 4px;color:var(--cocoa)}
-.card-price{font-size:1.1rem;font-weight:600;margin:0 2px 8px}
-.price-was{color:var(--muted);text-decoration:line-through;font-weight:400;margin-right:8px}.price-now{color:var(--sale)}
-.product-details-toggle summary{cursor:pointer;font-size:.9rem;color:var(--muted);padding:6px 2px}
-.details-content{padding-top:10px;font-size:.92rem}
-.card-thumbnails{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
-.card-thumbnails img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
-.card-specs p{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}
-.card-specs span{color:var(--muted)}.card-desc{margin-top:10px;color:var(--muted)}
-.paypal-wrapper{min-height:50px}
-.product-card.sold .card-main-image{opacity:.5}.product-card.sold .paypal-wrapper{display:none}
-.product-card.sold::after{content:"Sold, one of a kind";text-align:center;font-weight:600;color:var(--muted);padding:12px}
-.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.step-card{border-top:2px solid var(--cocoa);padding-top:16px}
-.step-number{font-family:'Fraunces',serif;color:var(--gold);font-size:1.4rem}
-.step-card h3{font-size:1.15rem;margin:6px 0;color:var(--cocoa)}.step-card p{color:var(--muted);font-size:.95rem}
-.clean-gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.gallery-card{display:block;aspect-ratio:1;overflow:hidden;border-radius:10px}
-.gallery-card img{width:100%;height:100%;object-fit:cover}
-.about-container{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
-.about-bg-image{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
-.about-content h2{margin-bottom:16px}.about-content p{margin-bottom:14px;max-width:34em;color:var(--muted)}
-.faq-container{max-width:760px}.faq-card{border-bottom:1px solid var(--line)}
-.faq-card summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;cursor:pointer;font-weight:600;color:var(--cocoa);list-style:none}
-.faq-card summary::-webkit-details-marker,.product-details-toggle summary::-webkit-details-marker{display:none}
-.faq-icon{font-size:1.4rem;transition:transform .2s}.faq-card[open] .faq-icon{transform:rotate(45deg)}
-.faq-answer{padding:0 0 18px;color:var(--muted)}
-.contact-wrapper-modern{display:grid;grid-template-columns:1fr 1fr;gap:48px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:40px}
-.contact-info-side p{color:var(--muted);margin:10px 0 22px}.contact-detail-item{margin-bottom:14px}
-.contact-label{display:block;font-size:.85rem;color:var(--muted)}
-.contact-detail-item a{color:var(--cocoa);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.form-group{margin-bottom:12px}
-.form-group input,.form-group textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--oat)}
-.form-group input:focus,.form-group textarea:focus{outline:2px solid var(--cocoa);background:#fff}
-.submit-btn{background:var(--cocoa);color:#fff;border:0;border-radius:999px;padding:13px 28px;font:inherit;font-weight:600;cursor:pointer}
-.submit-btn:hover{background:var(--cocoa-dark)}.submit-btn:disabled{opacity:.6}
-.footer{background:var(--cocoa);color:#e9dccd;padding:48px 0 28px;font-size:.95rem}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}
-.footer h3{font-size:1.1rem;color:#fff;margin-bottom:10px}.footer ul{list-style:none}.footer li{margin-bottom:6px}
-.footer a:hover{text-decoration:underline}.footer small{display:block;margin-top:32px;opacity:.7}
-@media(max-width:900px){
-.trust ul,.steps-grid{grid-template-columns:1fr 1fr}
-.about-container,.contact-wrapper-modern,.footer-grid{grid-template-columns:1fr;gap:28px}
-.hero-container{grid-template-columns:1fr;padding:48px 20px}.hero-image{order:-1}.hero-image img{max-height:260px}
-.menu-toggle{display:block}
-.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--oat);border-bottom:1px solid var(--line);padding:8px 20px 16px}
-.nav-links.open{display:flex}.nav-links li a{display:block;padding:12px 0}.order-now-btn{text-align:center;margin-top:8px}}
-@media(max-width:520px){.clean-gallery-grid{grid-template-columns:1fr 1fr}.contact-wrapper-modern{padding:24px 18px}.products-grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+  <link rel="stylesheet" href="static/style.css">
 </head>
 
 <body>
@@ -170,167 +79,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
     <h2>Shop</h2>
     <p class="section-subtitle">Choose a ready-to-ship sculpture or request a custom creation tailored from your photos.</p>
     
-    <div class="products-grid">
-      
-      <!-- Oglas 1: Pomeranac -->
-      <div class="product-card">
-        <div>
-          <div class="card-main-image">
-            <a href="static/images/pom1.jpg" data-fancybox="pomeranian-gallery">
-              <img loading="lazy" src="static/images/pom1.jpg" alt="Needle Felted Pomeranian">
-            </a>
-          </div>
-          <span class="card-badge">Ready to ship</span>
-          <h3>Needle Felted Pomeranian</h3>
-          <div class="card-price">$80.00 USD</div>
-
-          <!-- Padajući meni za sakrivanje detalja -->
-          <details class="product-details-toggle">
-            <summary>View details & description ▾</summary>
-            <div class="details-content">
-              <div class="card-thumbnails">
-                <a href="static/images/pom1.jpg" data-fancybox="pomeranian-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/pom1.jpg"></a>
-                <a href="static/images/pom2.jpg" data-fancybox="pomeranian-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/pom2.jpg"></a>
-                <a href="static/images/pom3.jpg" data-fancybox="pomeranian-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/pom3.jpg"></a>
-                <a href="static/images/pom4.jpg" data-fancybox="pomeranian-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/pom4.jpg"></a>
-              </div>
-              <div class="card-specs">
-                <p><span>Size:</span> Approx. 3.5 inches (9 cm)</p>
-                <p><span>Material:</span> 100% organic wool</p>
-                <p><span>Ready to ship:</span> 1-2 business days</p>
-              </div>
-              <p class="card-desc">This adorable 3.5-inch Pomeranian sculpture is handmade from 100% wool, capturing the soft texture and sweet expression of the breed.</p>
-            </div>
-          </details>
-        </div>
-        <div class="paypal-wrapper" id="paypal-container-P2FGLP4694Q4A"></div>
-      </div>
-
-      <!-- Oglas 2: Novi Pomeranac (Sniženo sa 100 na 80) -->
-      <div class="product-card">
-        <div>
-          <div class="card-main-image">
-            <a href="static/images/poms1.jpeg" data-fancybox="pomeranian-new-gallery">
-              <img loading="lazy" src="static/images/poms1.jpeg" alt="Needle Felted Pomeranian">
-            </a>
-          </div>
-          <span class="card-badge">Sale</span>
-          <h3>Needle Felted Pomeranian</h3>
-          <div class="card-price">
-            <span class="price-was">$100.00 USD</span>
-            <span class="price-now">$80.00 USD</span>
-          </div>
-
-          <!-- Padajući meni za sakrivanje detalja -->
-          <details class="product-details-toggle">
-            <summary>View details & description ▾</summary>
-            <div class="details-content">
-              <div class="card-thumbnails">
-                <a href="static/images/poms1.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms1.jpeg"></a>
-                <a href="static/images/poms2.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms2.jpeg"></a>
-                <a href="static/images/poms3.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms3.jpeg"></a>
-                <a href="static/images/poms4.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms4.jpeg"></a>
-                <a href="static/images/poms5.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms5.jpeg"></a>
-                <a href="static/images/poms6.jpeg" data-fancybox="pomeranian-new-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/poms6.jpeg"></a>
-              </div>
-              <div class="card-specs">
-                <p><span>Size:</span> Approx. 3.5 inches (9 cm)</p>
-                <p><span>Material:</span> 100% organic wool</p>
-                <p><span>Ready to ship:</span> 1-2 business days</p>
-              </div>
-              <p class="card-desc">A fluffy, beautifully hand-crafted Pomeranian miniature sculpture looking for a loving home.</p>
-            </div>
-          </details>
-        </div>
-        <div class="paypal-wrapper" id="paypal-container-PCX7X2BUL9T88"></div>
-      </div>
-
-      <!-- Oglas 3: Custom Sculpture -->
-      <div class="product-card" id="custom">
-        <div>
-          <div class="card-main-image">
-            <a href="static/images/galerija1.jpeg" data-fancybox="custom-gallery">
-              <img loading="lazy" src="static/images/galerija1.jpeg" alt="Custom Dog Sculpture">
-            </a>
-          </div>
-          <span class="card-badge gold">Commission</span>
-          <h3>Custom Dog Sculpture</h3>
-          <div class="card-price">$130.00 USD</div>
-
-          <!-- Padajući meni za sakrivanje detalja -->
-          <details class="product-details-toggle">
-            <summary>View details & description ▾</summary>
-            <div class="details-content">
-              <div class="card-thumbnails">
-                <a href="static/images/galerija1.jpeg" data-fancybox="custom-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/galerija1.jpeg"></a>
-                <a href="static/images/galerija2.jpeg" data-fancybox="custom-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/galerija2.jpeg"></a>
-                <a href="static/images/galerija3.jpeg" data-fancybox="custom-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/galerija3.jpeg"></a>
-                <a href="static/images/galerija4.jpeg" data-fancybox="custom-gallery"><img loading="lazy" alt="Handmade needle-felted wool sculpture" src="static/images/galerija4.jpeg"></a>
-              </div>
-              <div class="card-specs">
-                <p><span>Waiting time:</span> 6-8 weeks</p>
-                <p><span>Size:</span> 3-4" (perfect for display)</p>
-                <p><span>Eyes:</span> Round black glass</p>
-              </div>
-              <p class="card-desc">Crafted directly from your personal photos with extreme care. Send photos to mywoolice@gmail.com.</p>
-            </div>
-          </details>
-        </div>
-        <div class="paypal-wrapper" id="paypal-container-H24CVD3H5JH94"></div>
-      </div>
-
-             <div class="product-card">
-        <div>
-          <div class="card-main-image">
-            <a href="static/images/gnom1.jpeg" data-fancybox="gnome-gallery">
-              <img loading="lazy" src="static/images/gnom1.jpeg" alt="Needle felted gnome ornament in a wool hoop">
-            </a>
-          </div>
-          <span class="card-badge">Handmade</span>
-          <h3>Needle Felted Gnome Ornament</h3>
-          <div class="card-price">$30.00 USD</div>
-          <details class="product-details-toggle">
-            <summary>View details & description ▾</summary>
-            <div class="details-content">
-              <div class="card-thumbnails">
-                <a href="static/images/gnom2.jpeg" data-fancybox="gnome-gallery"><img loading="lazy" alt="Needle felted gnome ornament" src="static/images/gnom2.jpeg"></a>
-                <a href="static/images/gnom3.jpeg" data-fancybox="gnome-gallery"><img loading="lazy" alt="Needle felted gnome ornament" src="static/images/gnom3.jpeg"></a>
-                <a href="static/images/gnom4.jpeg" data-fancybox="gnome-gallery"><img loading="lazy" alt="Needle felted gnome ornament" src="static/images/gnom4.jpeg"></a>
-                <a href="static/images/gnom5.jpeg" data-fancybox="gnome-gallery"><img loading="lazy" alt="Needle felted gnome ornament" src="static/images/gnom5.jpeg"></a>
-              </div>
-              <div class="card-specs">
-                <p><span>Size:</span> 4.3" x 4.3" (11 x 11 cm)</p>
-              </div>
-              <p class="card-desc">A cheerful little gnome with a red polka-dot hat, green scarf and fluffy white beard, sitting in a hand-wrapped wool hoop. Needle felted by hand, perfect as a Christmas ornament or a cozy gift.</p>
-            </div>
-          </details>
-        </div>
-        <div class="paypal-wrapper" id="paypal-container-K53DT76TNKDJ8"></div>
-      </div>
-
-      <!-- PLANNER SAKRIVEN. Da ga vratis, obrisi znake za komentar oko bloka ispod, i obrisi // ispred paypal linije pri dnu fajla.
-      <div class="product-card" style="display:none">
-        <div>
-          <div class="card-main-image">
-            <img loading="lazy" src="static/images/planner.jpeg" alt="Woolice Felts Planner 2026">
-          </div>
-          <span class="card-badge">Digital Download</span>
-          <h3>Woolice Felts Planner 2026</h3>
-          <div class="card-price">$14.99 USD</div>
-
-          
-          <details class="product-details-toggle">
-            <summary>View details & description ▾</summary>
-            <div class="details-content">
-              <p class="card-desc">Bring warmth to your year with our 2026 planner. Features 12 unique photographs of my handmade sculptures.</p>
-            </div>
-          </details>
-        </div>
-        <div class="paypal-wrapper" id="paypal-container-9QZ5CQ24DXXGC"></div>
-      </div>
-      PLANNER KRAJ -->
-
-    </div>
+    <div class="products-grid" id="products"></div>
   </section>
 
   <!-- ABOUT ME -->
@@ -538,11 +287,6 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
       ]);
     }
 
-    paypal.HostedButtons({ hostedButtonId: "P2FGLP4694Q4A" }).render("#paypal-container-P2FGLP4694Q4A");
-    paypal.HostedButtons({ hostedButtonId: "PCX7X2BUL9T88" }).render("#paypal-container-PCX7X2BUL9T88");
-    paypal.HostedButtons({ hostedButtonId: "H24CVD3H5JH94" }).render("#paypal-container-H24CVD3H5JH94");
-    paypal.HostedButtons({ hostedButtonId: "K53DT76TNKDJ8" }).render("#paypal-container-K53DT76TNKDJ8");
-    // paypal.HostedButtons({ hostedButtonId: "9QZ5CQ24DXXGC" }).render("#paypal-container-9QZ5CQ24DXXGC");
   </script>
 
   <script>
@@ -576,6 +320,19 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
     const mt = document.querySelector(".menu-toggle"), nl = document.getElementById("nav-links");
     mt.addEventListener("click", () => mt.setAttribute("aria-expanded", nl.classList.toggle("open")));
     nl.addEventListener("click", e => { if (e.target.closest("a")) { nl.classList.remove("open"); mt.setAttribute("aria-expanded", "false"); } });
+  </script>
+<script>
+    const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    fetch("static/products.json").then(r => r.json()).then(list => {
+      document.getElementById("products").innerHTML = list.filter(p => !p.hidden).map(p => `
+        <a class="product-card${p.sold ? " sold" : ""}" ${p.anchor ? `id="${esc(p.anchor)}"` : ""} href="p/${esc(p.slug)}">
+          <div class="card-main-image"><img loading="lazy" src="static/images/${esc(p.images[0])}" alt="${esc(p.name)}"></div>
+          <span class="card-badge${p.badge_gold ? " gold" : ""}">${esc(p.badge)}</span>
+          <div><h3>${esc(p.name)}</h3>
+          <div class="card-price">${p.old_price ? `<span class="price-was">${esc(p.old_price)}</span><span class="price-now">${esc(p.price)}</span>` : esc(p.price)}</div>
+          <span class="card-link">View details</span></div>
+        </a>`).join("");
+    }).catch(() => { document.getElementById("products").textContent = "Could not load products. Please refresh."; });
   </script>
 </body>
 </html>

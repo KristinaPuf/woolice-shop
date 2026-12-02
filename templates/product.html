@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% raw %}
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VC12WN89V9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VC12WN89V9');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  
+  
+  
+  
+  
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Fancybox CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=BAAySwA2fitLTCPW8A3wKnCj06CGw2fAjcOK02IH-BNUjAyzoRZLDKgb-CpBVwVqHiXTY1SyFKMnsk1xts&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
+
+  
+{% endraw %}
+  <title>{{ p.name }} | Woolice Felts</title>
+  <meta name="description" content="{{ p.description|striptags|truncate(155) }}">
+  <meta property="og:title" content="{{ p.name }} | Woolice Felts">
+  <meta property="og:description" content="{{ p.description|striptags|truncate(155) }}">
+  <meta property="og:image" content="https://woolice.art/static/images/{{ p.images[0] }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://woolice.art/p/{{ p.slug }}">
+  <link rel="canonical" href="https://woolice.art/p/{{ p.slug }}">
+  <link rel="icon" href="/static/images/logo.jpeg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% raw %}<div class="announce">Worldwide shipping with tracking. Secure checkout with PayPal.</div>
+<nav class="header">
+    <div class="nav-wrapper">
+      <a href="/#" class="brand"><img src="/static/images/logo.jpeg" alt="" class="logo"><span>Woolice Felts</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#price" class="nav-btn">Shop</a></li>
+        <li><a href="/#gallery" class="nav-btn">Gallery</a></li>
+        <li><a href="/#how-it-works" class="nav-btn">How it works</a></li>
+        <li><a href="/#about" class="nav-btn">About</a></li>
+        <li><a href="/#faq" class="nav-btn">FAQ</a></li>
+        <li><a href="/#custom" class="nav-btn order-now-btn">Custom order</a></li>
+      </ul>
+    </div>
+  </nav>{% endraw %}
+  <main class="product-page">
+    <a class="back-link" href="/#price">&larr; Back to shop</a>
+    <div class="product-layout">
+      <div class="product-gallery">
+        <a class="gallery-main" href="/static/images/{{ p.images[0] }}" data-fancybox="g"><img src="/static/images/{{ p.images[0] }}" alt="{{ p.name }}"></a>
+        {% if p.images|length > 1 %}<div class="gallery-thumbs">
+          {% for im in p.images[1:] %}<a href="/static/images/{{ im }}" data-fancybox="g"><img loading="lazy" src="/static/images/{{ im }}" alt="{{ p.name }}"></a>
+          {% endfor %}</div>{% endif %}
+      </div>
+      <div class="product-info">
+        <span class="card-badge{% if p.badge_gold %} gold{% endif %}">{{ p.badge }}</span>
+        <h1>{{ p.name }}</h1>
+        <p class="p-price">{% if p.old_price %}<span class="price-was">{{ p.old_price }}</span><span class="price-now">{{ p.price }}</span>{% else %}{{ p.price }}{% endif %}</p>
+        <p class="p-desc">{{ p.description|safe }}</p>
+        {% if p.specs %}<ul class="p-specs">{% for l, v in p.specs %}<li><span>{{ l }}</span>{{ v }}</li>{% endfor %}</ul>{% endif %}
+        {% if p.sold %}<p class="sold-note">This piece has found its home. Would you like something similar? <a href="/#custom"><u>Order a custom sculpture</u></a>.</p>
+        {% else %}<div id="paypal-container-{{ p.paypal_id }}"></div>{% endif %}
+        <p class="p-note">Worldwide shipping with tracking. Secure checkout with PayPal.</p>
+      </div>
+    </div>
+  </main>
+{% raw %}<footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div><h3>Woolice Felts</h3><p>Handmade needle-felted dog sculptures, made to order from your photos.</p></div>
+      <div><h3>Shop</h3><ul><li><a href="/#price">Ready to ship</a></li><li><a href="/#custom">Custom sculpture</a></li><li><a href="/#faq">Shipping and FAQ</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="mailto:mywoolice@gmail.com">mywoolice@gmail.com</a></li><li><a href="https://instagram.com/woolicefelts" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+    </div>
+    <small>&copy; 2026 Woolice Felts</small>
+  </div></footer>{% endraw %}
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script>
+    Fancybox.bind("[data-fancybox]", { Thumbs: { autoStart: false } });
+    const mt = document.querySelector(".menu-toggle"), nl = document.getElementById("nav-links");
+    mt.addEventListener("click", () => mt.setAttribute("aria-expanded", nl.classList.toggle("open")));
+  </script>
+  {% if not p.sold %}<script>paypal.HostedButtons({ hostedButtonId: "{{ p.paypal_id }}" }).render("#paypal-container-{{ p.paypal_id }}");</script>{% endif %}
+</body>
+</html>
