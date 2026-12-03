@@ -1,33 +1,28 @@
 [
   {
-    "slug": "pomeranian-ready-to-ship",
-    "name": "Needle Felted Pomeranian",
-    "badge": "Ready to ship",
+    "slug": "brown-puppy",
+    "name": "Needle felted brown puppy",
+    "badge": "Handmade",
     "badge_gold": false,
     "price": "$80.00 USD",
     "old_price": null,
     "images": [
-      "pom1.jpg",
-      "pom2.jpg",
-      "pom3.jpg",
-      "pom4.jpg"
+      "braon1.jpeg",
+      "braon2.jpeg",
+      "braon3.jpeg",
+      "braon4.jpeg",
+      "braon5.jpeg",
+      "braon7.jpeg"
+
     ],
     "specs": [
       [
         "Size",
-        "Approx. 3.5 inches (9 cm)"
-      ],
-      [
-        "Material",
-        "100% organic wool"
-      ],
-      [
-        "Ready to ship",
-        "1-2 business days"
+        "4.3\" W x 3.1\" H (11 x 8 cm)"
       ]
     ],
-    "description": "This adorable 3.5-inch Pomeranian sculpture is handmade from 100% wool, capturing the soft texture and sweet expression of the breed.",
-    "paypal_id": "P2FGLP4694Q4A",
+    "description": "A sweet little brown puppy with black bead eyes, a red satin ribbon collar and a tiny \"love my dog\" heart charm. Needle felted by hand from wool, with every detail shaped one stitch at a time.",
+    "paypal_id": "L7BXRFB9LJVXN",
     "sold": false,
     "hidden": false
   },
@@ -99,6 +94,38 @@
     "anchor": "custom"
   },
   {
+    "slug": "pomeranian-ready-to-ship",
+    "name": "Needle Felted Pomeranian",
+    "badge": "Ready to ship",
+    "badge_gold": false,
+    "price": "$80.00 USD",
+    "old_price": null,
+    "images": [
+      "pom1.jpg",
+      "pom2.jpg",
+      "pom3.jpg",
+      "pom4.jpg"
+    ],
+    "specs": [
+      [
+        "Size",
+        "Approx. 3.5 inches (9 cm)"
+      ],
+      [
+        "Material",
+        "100% organic wool"
+      ],
+      [
+        "Ready to ship",
+        "1-2 business days"
+      ]
+    ],
+    "description": "This adorable 3.5-inch Pomeranian sculpture is handmade from 100% wool, capturing the soft texture and sweet expression of the breed.",
+    "paypal_id": "P2FGLP4694Q4A",
+    "sold": false,
+    "hidden": false
+  },
+  {
     "slug": "gnome-ornament",
     "name": "Needle Felted Gnome Ornament",
     "badge": "Handmade",
@@ -109,9 +136,7 @@
       "gnom1.jpeg",
       "gnom2.jpeg",
       "gnom3.jpeg",
-      "gnom4.jpeg",
       "gnom5.jpeg"
-
     ],
     "specs": [
       [

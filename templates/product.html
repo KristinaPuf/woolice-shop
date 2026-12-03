@@ -77,7 +77,8 @@
         <p class="p-desc">{{ p.description|safe }}</p>
         {% if p.specs %}<ul class="p-specs">{% for l, v in p.specs %}<li><span>{{ l }}</span>{{ v }}</li>{% endfor %}</ul>{% endif %}
         {% if p.sold %}<p class="sold-note">This piece has found its home. Would you like something similar? <a href="/#custom"><u>Order a custom sculpture</u></a>.</p>
-        {% else %}<div id="paypal-container-{{ p.paypal_id }}"></div>{% endif %}
+        {% elif p.paypal_id %}<div id="paypal-container-{{ p.paypal_id }}"></div>
+        {% else %}<p class="sold-note">To order this piece, email <a href="mailto:mywoolice@gmail.com"><u>mywoolice@gmail.com</u></a>.</p>{% endif %}
         <p class="p-note">Worldwide shipping with tracking. Secure checkout with PayPal.</p>
       </div>
     </div>
@@ -96,6 +97,6 @@
     const mt = document.querySelector(".menu-toggle"), nl = document.getElementById("nav-links");
     mt.addEventListener("click", () => mt.setAttribute("aria-expanded", nl.classList.toggle("open")));
   </script>
-  {% if not p.sold %}<script>paypal.HostedButtons({ hostedButtonId: "{{ p.paypal_id }}" }).render("#paypal-container-{{ p.paypal_id }}");</script>{% endif %}
+  {% if not p.sold and p.paypal_id %}<script>paypal.HostedButtons({ hostedButtonId: "{{ p.paypal_id }}" }).render("#paypal-container-{{ p.paypal_id }}");</script>{% endif %}
 </body>
 </html>
