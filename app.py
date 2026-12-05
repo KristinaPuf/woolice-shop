@@ -29,6 +29,10 @@ def index():
     return send_from_directory(".", "index.html")
 
 
+@app.route("/google84f31eb8067c1af5.html")
+def google_verify():
+    return send_from_directory(".", "google84f31eb8067c1af5.html")
+
 def load_products():
     with open(os.path.join(app.static_folder, "products.json"), encoding="utf-8") as f:
         return json.load(f)
