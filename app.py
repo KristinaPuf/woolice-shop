@@ -46,6 +46,22 @@ def product(slug):
     abort(404)
 
 
+@app.route("/sitemap.xml")
+def sitemap():
+    base = "https://woolice.art"
+    urls = [base + "/"]
+    for p in load_products():
+        if not p.get("hidden"):
+            urls.append(f"{base}/p/{p['slug']}")
+    items = "".join(f"<url><loc>{u}</loc></url>" for u in urls)
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + items + "</urlset>"
+    )
+    return app.response_class(xml, mimetype="application/xml")
+
+
 def send_telegram_message(message):
     if not BOT_TOKEN or not CHAT_ID:
         print("Telegram not configured")
