@@ -10,6 +10,9 @@ load_dotenv()
 
 app = Flask(__name__)
 
+from planner_delivery import bp as planner_bp
+app.register_blueprint(planner_bp)
+
 # Dozvoljeni sajtovi koji smeju da šalju porudžbine (GitHub Pages + Render)
 CORS(app, origins=[
     "https://kristinapuf.github.io",

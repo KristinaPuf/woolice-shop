@@ -157,12 +157,12 @@
     "price": "$14.99 USD",
     "old_price": null,
     "images": [
-      "planner.jpeg"
+      "planer1.png"
     ],
     "specs": [],
-    "description": "Bring warmth to your year with our 2026 planner. Features 12 unique photographs of my handmade sculptures.",
+    "description": "Bring warmth to your year with our 2027 planner. Features 12 unique photographs of my handmade sculptures.",
     "paypal_id": "9QZ5CQ24DXXGC",
     "sold": false,
-    "hidden": true
+    "hidden": false
   }
 ]
