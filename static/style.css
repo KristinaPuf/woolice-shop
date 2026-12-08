@@ -104,4 +104,5 @@ a.product-card{color:inherit}.card-link{font-size:.9rem;font-weight:600;color:va
 .p-specs{list-style:none;margin-bottom:24px}.p-specs li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
 .p-specs span{color:var(--muted)}.p-note{margin-top:16px;font-size:.9rem;color:var(--muted)}
 .sold-note{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.p-desc{white-space:pre-line;line-height:1.8em;}
 @media(max-width:900px){.product-layout{grid-template-columns:1fr;gap:24px}}
