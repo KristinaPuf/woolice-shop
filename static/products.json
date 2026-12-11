@@ -28,7 +28,7 @@
   },
   {
     "slug": "pomeranian-sale",
-    "name": "Needle Felted Pomeranian",
+    "name": "Needle felted pomeranian",
     "badge": "Sale",
     "badge_gold": false,
     "price": "$80.00 USD",
@@ -62,7 +62,7 @@
   },
   {
     "slug": "custom-dog-sculpture",
-    "name": "Custom Dog Sculpture",
+    "name": "Custom dog sculpture",
     "badge": "Commission",
     "badge_gold": true,
     "price": "$130.00 USD",
@@ -101,9 +101,27 @@
     "hidden": false,
     "anchor": "custom"
   },
+    {
+    "slug": "gift-certificate",
+    "name": "Custom sculpture gift certificate",
+    "badge": "Gift card",
+    "badge_gold": true,
+    "price": "$130.00 USD",
+    "old_price": null,
+    "images": ["gift-certificate.jpeg"],
+    "specs": [
+      ["Value", "One custom needle felted dog sculpture ($130 USD)"],
+      ["Valid", "12 months from purchase"],
+      ["Delivery", "Digital PDF sent by email"]
+    ],
+    "description": "Give the gift of a one-of-a-kind sculpture of their dog. The recipient sends photos of their dog and I handcraft a needle felted sculpture from them. You receive a printable gift certificate by email.",
+    "paypal_id": "GFVQF48ETFYGN",
+    "sold": false,
+    "hidden": false
+  },
   {
     "slug": "pomeranian-ready-to-ship",
-    "name": "Needle Felted Pomeranian",
+    "name": "Needle felted pomeranian",
     "badge": "Ready to ship",
     "badge_gold": false,
     "price": "$80.00 USD",
@@ -135,7 +153,7 @@
   },
   {
     "slug": "gnome-ornament",
-    "name": "Needle Felted Gnome Ornament",
+    "name": "Needle felted gnome ornament",
     "badge": "Handmade",
     "badge_gold": false,
     "price": "$30.00 USD",
@@ -159,8 +177,8 @@
   },
   {
     "slug": "planner",
-    "name": "Woolice Felts Planner 2027",
-    "badge": "Digital Download",
+    "name": "Woolice Felts planner 2027",
+    "badge": "Digital download",
     "badge_gold": false,
     "price": "$14.99 USD",
     "old_price": null,
@@ -169,7 +187,7 @@
     ],
     "specs": [],
     
-  "description": "Woolice Felts Planner 2027\nWhy you will love it:\nArtistic Design: 12 original images inspired by my handmade needle-felted dogs.\nDigital Format: You will receive a download link by email.\nSupport Small Business: By purchasing this planner, you are supporting my small business.\nOrganize your year in the most beautiful way possible! 🐾✨",
+  "description": "Woolice Felts planner 2027\nWhy you will love it:\nArtistic Design: 12 original images inspired by my handmade needle-felted dogs.\nDigital Format: You will receive a download link by email.\nSupport Small Business: By purchasing this planner, you are supporting my small business.\nOrganize your year in the most beautiful way possible! 🐾✨",
     "paypal_id": "9QZ5CQ24DXXGC",
     "sold": false,
     "hidden": false
