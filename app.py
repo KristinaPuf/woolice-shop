@@ -13,6 +13,9 @@ app = Flask(__name__)
 from planner_delivery import bp as planner_bp
 app.register_blueprint(planner_bp)
 
+from notice import register_notice
+register_notice(app)
+
 # Dozvoljeni sajtovi koji smeju da šalju porudžbine (GitHub Pages + Render)
 CORS(app, origins=[
     "https://kristinapuf.github.io",

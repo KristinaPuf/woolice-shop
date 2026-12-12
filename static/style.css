@@ -105,4 +105,8 @@ a.product-card{color:inherit}.card-link{font-size:.9rem;font-weight:600;color:va
 .p-specs span{color:var(--muted)}.p-note{margin-top:16px;font-size:.9rem;color:var(--muted)}
 .sold-note{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
 .p-desc{white-space:pre-line;line-height:1.8em;}
+/* ujednaceni naslovi kartica */
+.product-card{justify-content:flex-start}
+.product-card h3{color:var(--ink)}
+@media(min-width:521px){.product-card h3{min-height:2.3em}}
 @media(max-width:900px){.product-layout{grid-template-columns:1fr;gap:24px}}
