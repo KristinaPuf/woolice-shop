@@ -153,3 +153,8 @@ a.product-card{color:inherit}.card-link{font-size:.9rem;font-weight:600;color:va
 }
 @media(min-width:521px){.product-card h3{min-height:2.3em}}
 @media(max-width:900px){.product-layout{grid-template-columns:1fr;gap:24px}}
+.hx{min-height:max(700px,min(calc(100svh - 160px),860px))}
+@media(max-width:899px){
+.hx{min-height:calc(100svh - 170px)}
+.hx-stats{margin-top:auto}
+}
